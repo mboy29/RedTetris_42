@@ -32,8 +32,29 @@ The frontend is a **React** single-page application. The backend is a **Node.js 
 | **Bonus** | Sprint mode (speed increases with the level) and training mode (no impact on rankings) |
 | **Tests** | Jest unit tests and Supertest integration tests, with a coverage threshold enforced on every run |
 
-<!-- A short GIF of a multiplayer game here is the first thing a visitor will look at: -->
-<!-- <div align="center"><img src="docs/demo.gif" alt="Red Tetris gameplay" width="720"></div> -->
+<div align="center">
+  <img src="docs/multiplayer.jpg" alt="Multiplayer game: your board, next pieces and the opponent's board live" width="100%">
+  <sub>Multiplayer: your board and next pieces on the left, the opponent's board updated live on the right</sub>
+</div>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/register.jpg" alt="Registration page"></td>
+    <td width="50%"><img src="docs/leaderboard.jpg" alt="Home page with leaderboard podium"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Registration</sub></td>
+    <td align="center"><sub>Home: leaderboard, create or join a game</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/solo.jpg" alt="Solo game in progress"></td>
+    <td width="50%"><img src="docs/training.jpg" alt="Training mode screen"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Solo game</sub></td>
+    <td align="center"><sub>Training mode</sub></td>
+  </tr>
+</table>
 
 ---
 
