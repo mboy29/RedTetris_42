@@ -4,6 +4,15 @@
 
 **A real-time multiplayer Tetris in the browser: join a room, play side by side, and bury your opponents under penalty lines.**
 
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2020-FDE2B3?style=for-the-badge&logo=javascript&logoColor=1f3b70)
+![React](https://img.shields.io/badge/React-17-CCDBFD?style=for-the-badge&logo=react&logoColor=1f3b70)
+![Node.js](https://img.shields.io/badge/Node.js-Express-CFE1B9?style=for-the-badge&logo=node.js&logoColor=1f3b70)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-4-E2D1F9?style=for-the-badge&logo=socket.io&logoColor=1f3b70)
+![Docker](https://img.shields.io/badge/Docker-Compose-CCDBFD?style=for-the-badge&logo=docker&logoColor=1f3b70)
+![Tests](https://img.shields.io/badge/Coverage-%E2%89%A570%25-CFE1B9?style=for-the-badge&logo=jest&logoColor=1f3b70)
+![Grade](https://img.shields.io/badge/Validated-125%25-FFADC2?style=for-the-badge)
+![42 Nice](https://img.shields.io/badge/42-Nice-2b2b2b?style=for-the-badge)
+
 </div>
 
 ---

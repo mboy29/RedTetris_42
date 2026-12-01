@@ -1,6 +1,7 @@
 .env
-./app/frontend/node_modules
-./app/frontend/package-lock.json
-./app/backend/node_modules
-./app/backend/package-lock.json
-./app/backend/redtetris.db
+.DS_Store
+node_modules/
+app/backend/redtetris.db
+app/backend/__tests__/report/
+app/backend/__tests__/logs.txt
+app/frontend/build/
